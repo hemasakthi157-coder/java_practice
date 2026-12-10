@@ -1,0 +1,154 @@
+day 3 programsss
+
+
+1.factorial -if(n==0||n==1){
+    return 1;
+}
+\\\\\====\\\\\\
+2.prime no:int num,count=0;
+logic:
+int num,count=0
+for  (inti=1;i<=num;i++){
+    if(num%1==0){
+        count++;
+    }
+}
+if(count==2){
+    System.out.print(prime no)
+}
+else 
+System.out.println(not a prime;)
+\\\\\\\===========\\\\\\\\\\\
+
+3.PALINDROME:  int num,reverse=0,temp;
+logic: num =sc.nxtInt();
+temp =num;
+while(temp>0){
+ int digit=temp%10;
+ reverse=reverse*10+digit;
+    temp=temp/10;}
+if(num==reverse){
+    System.out.println("palindrome")
+    else
+        System.out.println("not a palindrome");
+
+}
+\\\\\ =======\\\\\\
+4.AMSTRONG: eg 153: 1^3 + 5^3 + 3^3 - 3 numbers iruku so 3 aala cap pannurom.
+int num,temp,sum=0,len=0,original;
+Scanner sc=new Scanner(System.in);
+num=sc.nextInt()
+temp=num;
+original=num;
+while(temp>0){
+    int digit =temp %10;
+    len++;
+    temp/=10  \\ temp =temp/10 meaning
+}
+while(original>0){
+    int digit=original%10;
+    sum+=(int)Math.pow(digit,len);
+    original=original/10;
+}
+if(num==sum){
+    Syste.out.println("amstrong");
+}
+else{
+    System.out.println("not");
+}
+\\\\\\\\\====\\\\\\\\\\
+5.PERFECT NUMBER
+import java.util.scanner;
+public class checkperfect{
+    public static void main (String[] args)
+    {
+        int sum  =0;
+        Scanner sc=new Scanner(System.in);
+        System.out.println("enter a number:");
+        int num =sc.nextInt();
+        for (int i=1;i<num;i++){
+            if(num %i==0){
+                sum+=i;
+            }
+
+        }
+        if(sum==num){
+            System.out.println("is a perfect square");
+        }
+        else {
+            System.out.println("not a perfect square ");
+        }
+    }
+}
+
+6.strong number:  eg:145= 1!+4!+5!
+\\\\
+DEEPSEEK
+
+\\\\\\\ HACKERLANK \\\\\\\\\\\ code ku 
+
+AFTERNOON -PATTERN QUESTION.
+
+[[[for(int i=0;i<5 i++)
+    System.out.println("row"+(i+1)"")
+    for(int j=0;j<5;j++)
+        system.out.println(" * ")
+o\p * * * * *
+    * * * * *
+    * * * * *
+    * * * * *
+    * * * * *]]]
+\\\\\\
+
+    [[[[for(int i=0;i<5 i++)
+    System.out.println("row"+(i+1)"")
+    for(int j=0;j<i;j++)
+        system.out.println(" * ")
+o\p * 
+    * *
+    * * *
+    * * * *
+    * * * * *]]]]
+
+[[[ for(int i=4;i>=0 i++){
+    System.out.println("row"+(i+1)"")
+    for(int j=0;j<i;j++)
+        system.out.println(" * ")}
+system.out.println("");
+o/p:
+* * * * *
+* * * * 
+* * *
+* *
+* ]]]
+
+
+ [[[[for(int i=0;i<5 i++)
+    //System.out.println("row"+(i+1)"")
+    for(int j=0;j<5;j++){
+        if(i==0||i==4||j==0||j==4){
+            system.out.println(" * ")
+
+        }
+        else{
+            system.out.print(" ")
+        }
+        system.out.println("")
+
+    }
+       o/p
+       * * * * *
+       *       *
+       *       *
+       *       *
+       * * * * *  ]]]]
+       
+\\\\=== OTP System\\\\     
+class Auth{
+    private string password="12345678";
+    public boolean authenticate(string passwoed)
+
+}
+       
+       
+
