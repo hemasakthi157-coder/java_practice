@@ -2,7 +2,7 @@ METHOD AND CLASS IN JAVA
 
 1.static method.
 2.non static method.
-==================
+=======================
 steps:
 indentifier
 type of function
@@ -14,7 +14,7 @@ lcm.java
 fibonacci.java
 non static.java
 
-============
+========================
 
 fibonaaci series :
 1,1,2,3,5,8,13
@@ -39,7 +39,7 @@ public class fibonacci {
 }
 
 
-=============
+========================
         LCM:
  public class lcm{
        public static void main(String[] args){
@@ -74,6 +74,6 @@ public static void main(String[] args){
     System.out.println("GCD is " +findGcd(a,b));
 }
 }
-====== HACKER RANK=========== praactise code 
+====== HACKER RANK=========== practice code 
 
 
