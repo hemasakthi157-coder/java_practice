@@ -8,6 +8,7 @@ public class divmatrix {
             {2, 4},
             {5, 8}
         };
+        
         for(int i=0; i<2; i++) {
             for(int j=0; j<2; j++) {
                 if(b[i][j] != 0) {
@@ -18,6 +19,7 @@ public class divmatrix {
                 }
             }
             System.out.println();
+
         }
     }
 }
