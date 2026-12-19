@@ -5,11 +5,11 @@ import java .util.Scanner;
     Scanner sc = new Scanner(System.in);
     int a =sc.nextInt();
     System.out.println("Factoriall of "+a+"is:"+factorial(a));}  
-public static int factorial(int n){
-    if(n==0){
+public static int factorial(int a){
+    if(a==0){
          return 1;
     }
-    return n*factorial(n-1);
+    return a*factorial(a-1);
  }
 }
  
