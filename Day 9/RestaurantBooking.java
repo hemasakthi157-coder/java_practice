@@ -1,23 +1,21 @@
 class Restaurant {
     String customerName;
     int tableNo;
-    int no_Of_Person;
-    int advanceAmount;
-
-    public Restaurant(String customerName, int tableNo, int no_Of_Person, int advanceAmount) {
+    int no_of_person;
+    int advance_Amount;
+    public Restaurant(String customerName, int tableNo, int no_of_person, int advanceAmount) {
         this.customerName = customerName;
         this.tableNo = tableNo;
-        this.no_Of_Person = no_Of_Person;
-        this.advanceAmount = advanceAmount;
+        this.no_of_person = no_of_person;
+        this.advance_Amount = advanceAmount;
     }
-
     void displayBooking(){
         System.out.println("Customer Name: " + customerName);
         System.out.println("Table No: " + tableNo);
-        System.out.println("No of Persons: " + no_Of_Person);
-        System.out.println("Advance Amount: " + advanceAmount);
+        System.out.println("No of Persons: " + no_of_person);
+        System.out.println("Advance Amount: " + advance_Amount);
 
-        if (advanceAmount >= 500) {
+        if (advance_Amount >= 500) {
             System.out.println("Table Reserved Successfully!");
         } else {
             System.out.println("You have to pay 500 or above to book the table");
@@ -26,7 +24,7 @@ class Restaurant {
 }
 public class RestaurantBooking {
     public static void main(String[] args) {
-        Restaurant customer = new Restaurant("HEMA", 5, 4, 200);
+        Restaurant customer = new Restaurant("HEMA", 5, 4, 2000);
         customer.displayBooking();
     }
 }

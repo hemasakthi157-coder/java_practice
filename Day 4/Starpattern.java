@@ -19,7 +19,6 @@ public class Starpattern {
                 }
                 System.out.print("*");
             }
-
             System.out.println();
         }
     }

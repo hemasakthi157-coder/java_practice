@@ -3,12 +3,14 @@ class Student{
     String name;
     String dept;
     String Batch;
-    public Student(String rollno, String name, String dept, String batch) {
+    long phone_no;
+    public Student(String rollno, String name, String dept, String batch ){ {
         this.rollno = rollno;
         this.name = name;
         this.dept = dept;
         this.Batch = batch;
     }
+}
    /// public Student(){
     ///    this.rollno = " ";
        /// this.name = " ";
@@ -22,6 +24,7 @@ class Student{
         System.out.println("Batch:" + Batch);
     }
 }
+
 public class RecordStudent {
     public static void main (String[] args){
       //  Student stu= new Student();
@@ -31,3 +34,4 @@ public class RecordStudent {
     } 
 
 }
+
